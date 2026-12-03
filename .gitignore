@@ -1,0 +1,14 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Office 临时锁文件
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Jupyter 与系统临时文件
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

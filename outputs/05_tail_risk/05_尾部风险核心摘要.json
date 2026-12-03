@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "n_portfolios": 2000,
+    "n_insured_per_portfolio": 10000,
+    "total_insured_years": 20000000,
+    "multi_portfolio_seed": 20260501,
+    "baseline_single_seed": 20261130,
+    "nursing_cap_rule": "保单年度累计最多30天、最高15,000元（模块03/04/05完全统一）",
+    "price_basis": "2020年价格（人民币元）"
+  },
+  "verification_vs_m3_m4": {
+    "seed": 20261130,
+    "n_insured": 10000,
+    "n_claimants": 2036,
+    "n_claims": 2662,
+    "m3_med_pure_premium": 2397.2589983316398,
+    "m4_full_pure_premium": 2650.8089983316404,
+    "m3_nursing_aligned_sum": 2535500.0,
+    "m5_nursing_vec_sum": 2535500.0,
+    "max_abs_diff_med": 2.9103830456733704e-11,
+    "max_abs_diff_basic": 5.820766091346741e-11,
+    "max_abs_diff_oop": 1.4551915228366852e-11,
+    "max_abs_diff_nursing": 0.0,
+    "max_abs_diff_full": 2.9103830456733704e-11
+  },
+  "portfolio_normal_comparison": {
+    "emp_mean_wan": 2610.406731354968,
+    "emp_std_wan": 123.63521521781195,
+    "emp_var95_wan": 2825.3003905436585,
+    "norm_var95_wan": 2813.7685635249118,
+    "var95_tail_excess_pct": 0.40983566197427823,
+    "emp_tvar95_wan": 2884.287037880027,
+    "norm_tvar95_wan": 2865.430673243686,
+    "tvar95_tail_excess_pct": 0.6580638928875393,
+    "emp_var99_wan": 2936.759592287681,
+    "norm_var99_wan": 2898.025251433507,
+    "var99_tail_excess_pct": 1.3365770651934117,
+    "emp_tvar99_wan": 2970.302268993829,
+    "norm_tvar99_wan": 2939.921065088995,
+    "tvar99_tail_excess_pct": 1.0334020278845113
+  },
+  "portfolio_bootstrap_ci_wan": {
+    "95": {
+      "var_se": 6.189014280742291,
+      "var_ci_lo": 2807.6639091116076,
+      "var_ci_hi": 2834.831833339739,
+      "tvar_se": 7.810842979859034,
+      "tvar_ci_lo": 2869.2263605077387,
+      "tvar_ci_hi": 2900.035522226426
+    },
+    "99": {
+      "var_se": 13.29343376059365,
+      "var_ci_lo": 2904.058256113356,
+      "var_ci_hi": 2957.451927889822,
+      "tvar_se": 9.599625960207874,
+      "tvar_ci_lo": 2948.2958039597866,
+      "tvar_ci_hi": 2985.400974685689
+    }
+  },
+  "extreme_claim_counts_pooled": {
+    "total_insured_years": 20000000,
+    "gt_200k_count": 6156,
+    "gt_500k_count": 474,
+    "gt_1m_count": 130,
+    "gt_3m_count": 3,
+    "max_single_insured_full": 4418830.255198406,
+    "max_single_claim_cost": 10670579.856744213
+  }
+}

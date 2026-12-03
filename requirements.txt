@@ -1,0 +1,7 @@
+# 百万医疗保险精算模拟整合代码库依赖
+# 已验证环境：Python 3.12
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.12.0
+openpyxl>=3.1.0
+matplotlib>=3.8.0
